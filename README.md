@@ -72,6 +72,7 @@
 | [0022-generate-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0115-distinct-subsequences) |
@@ -94,6 +95,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
