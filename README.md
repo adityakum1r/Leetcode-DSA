@@ -32,6 +32,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0494-target-sum) |
+| [0496-next-greater-element-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0518-coin-change-ii) |
 | [0705-design-hashset](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0705-design-hashset) |
 | [0740-delete-and-earn](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0740-delete-and-earn) |
@@ -59,6 +60,7 @@
 | [0202-happy-number](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0496-next-greater-element-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0705-design-hashset) |
 | [0740-delete-and-earn](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0740-delete-and-earn) |
 | [0771-jewels-and-stones](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0771-jewels-and-stones) |
@@ -100,6 +102,7 @@
 | [0143-reorder-list](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0496-next-greater-element-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -424,4 +427,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0069-sqrtx) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
