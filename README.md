@@ -92,6 +92,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2409-count-days-spent-together](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2409-count-days-spent-together) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
@@ -218,6 +219,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0202-happy-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
 | ------- |
