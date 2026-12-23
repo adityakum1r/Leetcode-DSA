@@ -255,6 +255,7 @@
 | [0112-path-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0112-path-sum) |
 | [0207-course-schedule](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0207-course-schedule) |
 | [0279-perfect-squares](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0279-perfect-squares) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 ## 0-1 Knapsack
 |  |
@@ -370,6 +371,7 @@
 | [0257-binary-tree-paths](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -406,6 +408,7 @@
 | [0257-binary-tree-paths](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
