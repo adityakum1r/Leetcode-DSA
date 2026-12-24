@@ -233,6 +233,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0202-happy-number) |
+| [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
 |  |
@@ -325,6 +326,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -349,6 +351,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0242-valid-anagram) |
+| [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -434,6 +437,7 @@
 ## Design
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0705-design-hashset) |
 ## Hash Function
@@ -491,5 +495,6 @@
 ## Data Stream
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
