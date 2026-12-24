@@ -48,6 +48,7 @@
 | [0983-minimum-cost-for-tickets](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0983-minimum-cost-for-tickets) |
 | [1046-last-stone-weight](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1046-last-stone-weight) |
 | [1049-last-stone-weight-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1049-last-stone-weight-ii) |
+| [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -175,6 +176,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 ## Backtracking
 |  |
 | ------- |
@@ -333,6 +335,7 @@
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1046-last-stone-weight) |
+| [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 ## Merge Sort
 |  |
 | ------- |
@@ -356,6 +359,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0973-k-closest-points-to-origin](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0973-k-closest-points-to-origin) |
+| [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Longest Common Subsequence
 |  |
@@ -497,4 +501,8 @@
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0295-find-median-from-data-stream) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0703-kth-largest-element-in-a-stream) |
+## Simulation
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
