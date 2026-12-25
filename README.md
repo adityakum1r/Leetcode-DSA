@@ -52,6 +52,7 @@
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 | [1792-maximum-average-pass-ratio](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1792-maximum-average-pass-ratio) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -196,6 +197,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1792-maximum-average-pass-ratio](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1792-maximum-average-pass-ratio) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Math
 |  |
 | ------- |
@@ -339,6 +341,7 @@
 | [1046-last-stone-weight](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 | [1792-maximum-average-pass-ratio](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1792-maximum-average-pass-ratio) |
+| [2208-minimum-operations-to-halve-array-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2208-minimum-operations-to-halve-array-sum) |
 ## Merge Sort
 |  |
 | ------- |
