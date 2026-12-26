@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void dfs(int node,vector<int>adjlist[],vector<bool>&visited){
+    void dfs(int node, vector<vector<int>>adjlist,vector<bool>&visited){
         visited[node] = true;
         for(auto i:adjlist[node]){
             if(!visited[i]){
@@ -10,7 +10,7 @@ public:
     }
     int findCircleNum(vector<vector<int>>& isConnected) {
        int n = isConnected.size();
-       vector<int>adjlist[n];
+       vector<vector<int>>adjlist(n);
        for(int i=0;i<n;i++){
         for(int j=0;j<n;j++){
             if(isConnected[i][j] && i!=j){
