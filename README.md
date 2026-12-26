@@ -58,6 +58,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 | [0771-jewels-and-stones](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0771-jewels-and-stones) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3842-toggle-light-bulbs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -371,6 +373,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3842-toggle-light-bulbs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -520,4 +523,5 @@
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
+| [3842-toggle-light-bulbs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
