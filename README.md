@@ -48,6 +48,7 @@
 | [0973-k-closest-points-to-origin](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0973-k-closest-points-to-origin) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0983-minimum-cost-for-tickets](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0983-minimum-cost-for-tickets) |
+| [0994-rotting-oranges](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1046-last-stone-weight) |
 | [1049-last-stone-weight-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1049-last-stone-weight-ii) |
 | [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
@@ -177,6 +178,7 @@
 | [0200-number-of-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0733-flood-fill](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Prefix Sum
@@ -278,6 +280,7 @@
 | [0547-number-of-provinces](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0733-flood-fill) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
 ## 0-1 Knapsack
 |  |
