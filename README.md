@@ -110,6 +110,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2409-count-days-spent-together](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -221,6 +222,7 @@
 | [1137-n-th-tribonacci-number](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1137-n-th-tribonacci-number) |
 | [2409-count-days-spent-together](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2409-count-days-spent-together) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -531,4 +533,5 @@
 | ------- |
 | [1094-car-pooling](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1094-car-pooling) |
 | [3842-toggle-light-bulbs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/adityakum1r/Leetcode-DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
