@@ -40,6 +40,7 @@
 | [0494-target-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0496-next-greater-element-i) |
 | [0518-coin-change-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0542-01-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0705-design-hashset](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0705-design-hashset) |
 | [0733-flood-fill](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0733-flood-fill) |
@@ -165,6 +166,7 @@
 | [0494-target-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0678-valid-parenthesis-string) |
 | [0740-delete-and-earn](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -178,6 +180,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0542-01-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
@@ -279,6 +282,7 @@
 | [0200-number-of-islands](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0207-course-schedule) |
 | [0279-perfect-squares](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0279-perfect-squares) |
+| [0542-01-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0733-flood-fill) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0958-check-completeness-of-a-binary-tree) |
