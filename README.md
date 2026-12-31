@@ -220,6 +220,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0070-climbing-stairs) |
@@ -236,6 +237,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0050-powx-n) |
 | [0143-reorder-list](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0143-reorder-list) |
@@ -339,6 +341,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0002-add-two-numbers) |
 | [0023-merge-k-sorted-lists](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
