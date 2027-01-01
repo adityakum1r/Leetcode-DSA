@@ -331,6 +331,7 @@
 | [0162-find-peak-element](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityakum1r/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -567,4 +568,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0785-is-graph-bipartite) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adityakum1r/Leetcode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
